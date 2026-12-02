@@ -1,0 +1,3 @@
+Meeting notes - sprint 4
+- finish sync utility
+- demo pre-signed URLs
